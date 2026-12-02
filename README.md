@@ -34,6 +34,7 @@ Projetos públicos selecionados pelo foco em **dados, automação e qualidade**.
 | Projeto | Competências demonstradas | Por onde começar |
 | --- | --- | --- |
 | **[Nexo Dados](https://github.com/alex10presam-lang/nexo-dados#readme)** | Preparação de dados, indicadores auditáveis, Python e SQLite | [Caso de qualidade industrial](https://github.com/alex10presam-lang/nexo-dados#caso-de-portfólio--qualidade-industrial) |
+| **[Painel de Dados](https://github.com/alex10presam-lang/Painel_de_Dados-#readme)** | Preparação de CSV/Excel, cálculo de indicadores de qualidade e visualização interativa | [Experimentar o painel](https://github.com/alex10presam-lang/Painel_de_Dados-#experimente-o-painel) |
 | **[ScrapFlow](https://github.com/alex10presam-lang/scrapflow#readme)** | Validação de CSV/Excel, cálculo de perdas e automação de relatórios | [Resultado reproduzível](https://github.com/alex10presam-lang/scrapflow#um-resultado-que-você-pode-conferir) |
 | **[IQC Automation](https://github.com/alex10presam-lang/iqc-automation-portfolio#readme)** | Integração com Protheus, automação de Excel e validação por célula | [Demonstração com dados fictícios](https://github.com/alex10presam-lang/iqc-automation-portfolio#demonstração-em-um-minuto) |
 | **[Portal RNC](https://github.com/alex10presam-lang/portal-rnc-demo#readme)** | Fluxos de qualidade, rastreabilidade, regras e indicadores | [Roteiro da demonstração](https://github.com/alex10presam-lang/portal-rnc-demo#um-roteiro-rápido-para-conhecer-o-portal) |
@@ -43,6 +44,14 @@ Os exemplos desses projetos usam dados fictícios ou sintéticos. As métricas d
 <a id="em-destaque"></a>
 
 ### Em destaque · Dados e qualidade
+
+#### Painel de Dados · Análise de qualidade industrial
+
+Painel interativo para explorar a aprovação de auditorias (PQC) e o rendimento na primeira passagem (FPY). Os filtros por período e dimensões operacionais ajudam a investigar onde se concentram pendências, reprovações e defeitos. A demonstração roda offline com dados fictícios.
+
+**JavaScript · D3.js · Python para gerar o HTML**
+
+[Experimentar o painel](https://github.com/alex10presam-lang/Painel_de_Dados-#experimente-o-painel) · [Conferir como os indicadores são calculados](https://github.com/alex10presam-lang/Painel_de_Dados-#como-os-indicadores-s%C3%A3o-calculados)
 
 <table>
   <tr>
