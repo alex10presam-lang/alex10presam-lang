@@ -33,6 +33,7 @@ Projetos públicos selecionados pelo foco em **dados, automação e qualidade**.
 
 | Projeto | Competências demonstradas | Por onde começar |
 | --- | --- | --- |
+| **[Ordem Cinco](https://github.com/alex10presam-lang/ordem-cinco)** | Previsão de refugo, preparação em SQL e avaliação temporal | [Experimentar a fila de inspeção](https://alex10presam-lang.github.io/ordem-cinco/) |
 | **[Nexo Dados](https://github.com/alex10presam-lang/nexo-dados#readme)** | Preparação de dados, indicadores auditáveis, Python e SQLite | [Caso de qualidade industrial](https://github.com/alex10presam-lang/nexo-dados#caso-de-portfólio--qualidade-industrial) |
 | **[Painel de Dados](https://github.com/alex10presam-lang/Painel_de_Dados-#readme)** | Preparação de CSV/Excel, cálculo de indicadores de qualidade e visualização interativa | [Experimentar o painel](https://github.com/alex10presam-lang/Painel_de_Dados-#experimente-o-painel) |
 | **[ScrapFlow](https://github.com/alex10presam-lang/scrapflow#readme)** | Validação de CSV/Excel, cálculo de perdas e automação de relatórios | [Resultado reproduzível](https://github.com/alex10presam-lang/scrapflow#um-resultado-que-você-pode-conferir) |
@@ -44,6 +45,12 @@ Os exemplos desses projetos usam dados fictícios ou sintéticos. As métricas d
 <a id="em-destaque"></a>
 
 ### Em destaque · Dados e qualidade
+
+#### Ordem Cinco · Quais cinco ordens inspecionar primeiro?
+
+A equipe de qualidade tem cinco inspeções disponíveis por turno. Escolha um turno no painel, veja as ordens priorizadas e abra **Conferir resultado** para comparar a previsão com o refugo registrado. No mês de teste, as ordens selecionadas pelo modelo concentraram **59,4% das unidades perdidas**, contra **51,0%** pela taxa histórica do produto. O estudo usa dados fictícios.
+
+[Abrir o painel online](https://alex10presam-lang.github.io/ordem-cinco/) · [Conferir o modelo e a avaliação](https://github.com/alex10presam-lang/ordem-cinco#resultado-reproduz%C3%ADvel)
 
 #### Painel de Dados · Análise de qualidade industrial
 
