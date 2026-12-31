@@ -7,6 +7,12 @@
   <strong>Python para automatizar rotinas. Dados para entender processos.</strong>
 </p>
 
+## Comece por aqui
+
+- **[Experimentar o Ordem Cinco](https://alex10presam-lang.github.io/ordem-cinco/)** — Escolha um turno e compare as cinco ordens priorizadas pelo modelo com as perdas observadas.
+- **[Ver a consulta SQL do Rastro Unidade](https://github.com/alex10presam-lang/rastro-unidade/blob/main/sql/excecoes.sql)** — Veja como a consulta distingue leituras repetidas da mesma unidade de um MAC associado a dois números de série.
+- **[Conferir o erro de planilha no IQC](https://github.com/alex10presam-lang/iqc-automation-portfolio/blob/main/docs/conferencia.md)** — A contagem de linhas bate, mas a célula `B3` contém 99 em vez de 7. Veja como o conferidor identifica a divergência.
+
 <p align="center">
   <a href="#em-destaque">Em destaque</a> &nbsp;·&nbsp;
   <a href="#projetos">Projetos</a> &nbsp;·&nbsp;
