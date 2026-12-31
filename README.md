@@ -161,6 +161,7 @@ O projeto confere se os valores das planilhas atualizadas correspondem às fonte
 - **Inventus Power · desde agosto de 2026:** tratamento de dados, atualização de bases e indicadores da qualidade e participação em melhorias com planilhas automatizadas e Power BI.
 - **Projetos independentes · desde 2023:** desenvolvimento de ferramentas em Python para estoque, vendas e organização de dados de pequenos negócios em Manaus.
 - **Academia STEM (Samsung) · novembro de 2022 a novembro de 2024:** coordenação de uma equipe de **seis pessoas** na entrega de **dois aplicativos**, para navegação fluvial e reciclagem, além de documentação técnica e uso de Scrum e Kanban.
+- Na mesma experiência, integrei uma equipe de **cinco pessoas** em um estudo de desempenho de motor elétrico.
 
 **Formação e cursos**
 
@@ -184,7 +185,7 @@ Automatizei uma rotina de planilhas com Python. O tempo de execução passou de 
 <h2 align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/section-ferramentas-v4.png"><img src="assets/section-ferramentas-v4.gif" alt="Ferramentas" width="1200"></picture></h2>
 
 **Dados e BI**  
-Excel intermediário · Power Query · DAX · Power BI básico · SQL básico
+Excel intermediário · Power Query · DAX · Power BI básico · SQL intermediário
 
 **Programação e automação**  
 Python intermediário · HTML intermediário · JavaScript básico
