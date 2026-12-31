@@ -4,14 +4,14 @@
 </picture>
 
 <p align="center">
-  <strong>Python para automatizar rotinas. Dados para entender processos.</strong>
+  <strong>Uso Python para automatizar planilhas e investigar problemas de qualidade na produção.</strong>
 </p>
 
 ## Comece por aqui
 
-- **[Experimentar o Ordem Cinco](https://alex10presam-lang.github.io/ordem-cinco/)** — Escolha um turno e compare as cinco ordens priorizadas pelo modelo com as perdas observadas.
-- **[Ver a consulta SQL do Rastro Unidade](https://github.com/alex10presam-lang/rastro-unidade/blob/main/sql/excecoes.sql)** — Veja como a consulta distingue leituras repetidas da mesma unidade de um MAC associado a dois números de série.
-- **[Conferir o erro de planilha no IQC](https://github.com/alex10presam-lang/iqc-automation-portfolio/blob/main/docs/conferencia.md)** — A contagem de linhas bate, mas a célula `B3` contém 99 em vez de 7. Veja como o conferidor identifica a divergência.
+- **[Experimentar o Ordem Cinco](https://alex10presam-lang.github.io/ordem-cinco/)** — Se você só pudesse fazer cinco inspeções neste turno, por onde começaria? Escolha um turno e descubra quantas peças foram perdidas nos pedidos que o programa indicou.
+- **[Ver a consulta SQL do Rastro Unidade](https://github.com/alex10presam-lang/rastro-unidade/blob/main/sql/excecoes.sql)** — Escrevi uma consulta ao banco de dados para descobrir quando dois aparelhos aparecem com o mesmo endereço de rede (MAC). Você também pode [ver os dois registros na lista de ocorrências](https://github.com/alex10presam-lang/rastro-unidade/blob/main/dados/excecoes_exemplo.csv).
+- **[Conferir o erro de planilha no IQC](https://github.com/alex10presam-lang/iqc-automation-portfolio/blob/main/docs/conferencia.md)** — A planilha tem o número certo de linhas. Mesmo assim, a célula `B3` mostra 99 unidades onde deveria haver 7. O relatório aponta a diferença.
 
 <p align="center">
   <a href="#em-destaque">Em destaque</a> &nbsp;·&nbsp;
@@ -29,25 +29,25 @@
 
 Sou **Alexandre Prestes**, estudante de **Engenharia Elétrica**, em Manaus, e estagiário em **Qualidade e Análise de Dados na Inventus Power**.
 
-Meu foco é **análise de dados, Business Intelligence e automações em Python**. Trabalho com extração e tratamento de bases, atualização de indicadores da qualidade e automação de planilhas, utilizando também **Power Query e DAX**. Estou aprofundando meus conhecimentos em **Power BI e SQL**.
+No meu dia a dia, reúno dados de planilhas, confiro se os valores fazem sentido e preparo gráficos para a equipe de qualidade. Uso Python para automatizar tarefas repetitivas, Power Query para organizar os dados e DAX para escrever os cálculos dos painéis. Estou aprofundando meus estudos em Power BI e SQL.
 
 <a id="projetos"></a>
 
 <h2 align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/section-projetos-v4.png"><img src="assets/section-projetos-v4.gif" alt="Projetos" width="1200"></picture></h2>
 
-Projetos públicos selecionados pelo foco em **dados, automação e qualidade**. Cada README apresenta o problema, a implementação, como experimentar e os limites da versão. As imagens vêm dos próprios repositórios.
+Escolha uma pergunta que lhe interesse. Na última coluna, deixei um exemplo para você explorar.
 
-| Projeto | Competências demonstradas | Por onde começar |
+| Projeto | Para que serve | Por onde começar |
 | --- | --- | --- |
-| **[Ordem Cinco](https://github.com/alex10presam-lang/ordem-cinco)** | Previsão de refugo, preparação em SQL e avaliação temporal | [Experimentar a fila de inspeção](https://alex10presam-lang.github.io/ordem-cinco/) |
-| **[Nexo Dados](https://github.com/alex10presam-lang/nexo-dados#readme)** | Preparação de dados, indicadores auditáveis, Python e SQLite | [Caso de qualidade industrial](https://github.com/alex10presam-lang/nexo-dados#caso-de-portfólio--qualidade-industrial) |
-| **[Painel de Dados](https://github.com/alex10presam-lang/Painel_de_Dados-#readme)** | Indicadores de qualidade com Power Query e DAX, filtros por linha e mês | [Conferir um recorte em Power BI](https://github.com/alex10presam-lang/Painel_de_Dados-/tree/main/power-bi) |
-| **[Rastro Unidade](https://github.com/alex10presam-lang/rastro-unidade)** | Python e SQL para distinguir releituras de conflitos entre MAC e número de série | [Ver exceções por lote e etapa](https://github.com/alex10presam-lang/rastro-unidade/blob/main/dados/excecoes_exemplo.csv) |
-| **[ScrapFlow](https://github.com/alex10presam-lang/scrapflow#readme)** | Validação de CSV/Excel, cálculo de perdas e automação de relatórios | [Resultado reproduzível](https://github.com/alex10presam-lang/scrapflow#um-resultado-que-você-pode-conferir) |
-| **[IQC Automation](https://github.com/alex10presam-lang/iqc-automation-portfolio#readme)** | Integração com Protheus, automação de Excel e validação por célula | [Demonstração com dados fictícios](https://github.com/alex10presam-lang/iqc-automation-portfolio#demonstração-em-um-minuto) |
-| **[Portal RNC](https://github.com/alex10presam-lang/portal-rnc-demo#readme)** | Fluxos de qualidade, rastreabilidade, regras e indicadores | [Roteiro da demonstração](https://github.com/alex10presam-lang/portal-rnc-demo#um-roteiro-rápido-para-conhecer-o-portal) |
+| **[Ordem Cinco](https://github.com/alex10presam-lang/ordem-cinco)** | Mostrar quais pedidos de produção inspecionar primeiro quando o tempo é curto. | [Experimentar a fila de inspeção](https://alex10presam-lang.github.io/ordem-cinco/) |
+| **[Nexo Dados](https://github.com/alex10presam-lang/nexo-dados#readme)** | Descobrir por que um número mudou e conferir a conta na planilha. | [Caso de qualidade industrial](https://github.com/alex10presam-lang/nexo-dados#caso-de-portfólio--qualidade-industrial) |
+| **[Painel de Dados](https://github.com/alex10presam-lang/Painel_de_Dados-#readme)** | Ver em quais linhas e meses aparecem mais defeitos ou reprovações. | [Conferir um recorte em Power BI](https://github.com/alex10presam-lang/Painel_de_Dados-/tree/main/power-bi) |
+| **[Rastro Unidade](https://github.com/alex10presam-lang/rastro-unidade)** | Localizar dois aparelhos cadastrados com o mesmo endereço de rede. | [Ver exceções por lote e etapa](https://github.com/alex10presam-lang/rastro-unidade/blob/main/dados/excecoes_exemplo.csv) |
+| **[ScrapFlow](https://github.com/alex10presam-lang/scrapflow#readme)** | Somar as peças perdidas e calcular quanto elas custaram. | [Resultado reproduzível](https://github.com/alex10presam-lang/scrapflow#um-resultado-que-você-pode-conferir) |
+| **[IQC Automation](https://github.com/alex10presam-lang/iqc-automation-portfolio#readme)** | Localizar o valor que foi copiado errado para o Excel. | [Ler a conferência da planilha](https://github.com/alex10presam-lang/iqc-automation-portfolio/blob/main/docs/conferencia.md) |
+| **[Portal RNC](https://github.com/alex10presam-lang/portal-rnc-demo#readme)** | Acompanhar um defeito desde o registro até a nova inspeção. | [Roteiro da demonstração](https://github.com/alex10presam-lang/portal-rnc-demo#um-roteiro-rápido-para-conhecer-o-portal) |
 
-Os exemplos desses projetos usam dados fictícios ou sintéticos. As métricas das demonstrações ilustram os cálculos e são distintas dos resultados da minha experiência profissional.
+Os dados dos projetos foram criados para demonstração. Você pode acompanhar cada exemplo e conferir de onde vêm os números.
 
 <a id="em-destaque"></a>
 
@@ -55,13 +55,13 @@ Os exemplos desses projetos usam dados fictícios ou sintéticos. As métricas d
 
 #### Ordem Cinco · Quais cinco ordens inspecionar primeiro?
 
-A equipe de qualidade tem cinco inspeções disponíveis por turno. Escolha um turno no painel, veja as ordens priorizadas e abra **Conferir resultado** para comparar a previsão com o refugo registrado. No mês de teste, as ordens selecionadas pelo modelo concentraram **59,4% das unidades perdidas**, contra **51,0%** pela taxa histórica do produto. O estudo usa dados fictícios.
+No teste com dados fictícios, a equipe podia inspecionar cinco pedidos de produção por turno. Os pedidos escolhidos pelo programa reuniram **59,4% das peças descartadas no mês**. Usando só a taxa passada de perdas de cada produto e a quantidade planejada, a fila reuniu **51,0%**. Abra **Conferir resultado** para comparar as escolhas em um turno.
 
 [Abrir o painel online](https://alex10presam-lang.github.io/ordem-cinco/) · [Conferir o modelo e a avaliação](https://github.com/alex10presam-lang/ordem-cinco#resultado-reproduz%C3%ADvel)
 
 #### Painel de Dados · Análise de qualidade industrial
 
-Painel interativo para explorar a aprovação de auditorias (PQC) e o rendimento na primeira passagem (FPY). Os filtros por período e dimensões operacionais ajudam a investigar onde se concentram pendências, reprovações e defeitos. A demonstração roda offline com dados fictícios.
+Escolha uma linha de produção e um mês. Na página de auditorias (PQC), veja quantas verificações foram aprovadas ou ficaram pendentes. Na página de rendimento (FPY), compare o número de defeitos com o total de peças produzidas. A versão para navegador funciona sem internet depois do download.
 
 **JavaScript · D3.js · Python para gerar o HTML**
 
@@ -72,7 +72,7 @@ Painel interativo para explorar a aprovação de auditorias (PQC) e o rendimento
     <td width="50%" valign="top">
       <h3><a href="https://github.com/alex10presam-lang/nexo-dados#readme">Nexo Dados · Análise de planilhas ↗</a></h3>
       <p align="center"><a href="https://github.com/alex10presam-lang/nexo-dados#readme"><img src="https://raw.githubusercontent.com/alex10presam-lang/nexo-dados/main/docs/demo-qualidade.gif" alt="Demonstração do Nexo Dados: preparação de dados e investigação de indicadores de qualidade com dados sintéticos" width="420"></a></p>
-      <p>Importação e preparação de CSV/Excel, indicadores auditáveis e investigação de mudanças, com assistência opcional de IA.</p>
+      <p>O Nexo encontra linhas repetidas em uma planilha e mostra como os resultados mudam quando você corrige os dados. Dá para abrir a fórmula e conferir a conta.</p>
       <p><strong>Python · SQLite · JavaScript · HTML/CSS</strong></p>
       <p><a href="https://github.com/alex10presam-lang/nexo-dados#rodar-a-demonstra%C3%A7%C3%A3o">Executar a demonstração ↗</a> · <a href="https://github.com/alex10presam-lang/nexo-dados#caso-de-portf%C3%B3lio--qualidade-industrial">Conferir o caso de qualidade ↗</a></p>
       <p><sub>Exemplo reproduzível: 4% de rejeição em 600 itens; comparação da linha A de 3% para 8%. Dados sintéticos e demonstração sem chave de API.</sub></p>
@@ -80,7 +80,7 @@ Painel interativo para explorar a aprovação de auditorias (PQC) e o rendimento
     <td width="50%" valign="top">
       <h3><a href="https://github.com/alex10presam-lang/portal-rnc-demo#readme">Portal RNC · Gestão da qualidade ↗</a></h3>
       <p align="center"><a href="https://github.com/alex10presam-lang/portal-rnc-demo#readme"><img src="https://raw.githubusercontent.com/alex10presam-lang/portal-rnc-demo/main/docs/screenshots/02-minha-mesa.png" alt="Minha mesa do Portal RNC com indicadores de situação e pendências fictícias" width="420"></a></p>
-      <p>Do registro da não conformidade à ação corretiva: cinco etapas, reinspeções, evidências, histórico e indicadores.</p>
+      <p>Quando aparece um defeito, o portal mostra quem ficou responsável, o que foi feito e se o lote passou na nova inspeção.</p>
       <p><strong>JavaScript · Node.js · Vite · ECharts</strong></p>
       <p><a href="https://github.com/alex10presam-lang/portal-rnc-demo#como-executar">Executar a demonstração ↗</a> · <a href="https://github.com/alex10presam-lang/portal-rnc-demo#telas-do-sistema">Ver as telas ↗</a></p>
       <p><sub>Edição independente com identidade própria e 15 registros fictícios por sessão. Sem conexão com banco ou infraestrutura corporativa.</sub></p>
@@ -97,7 +97,7 @@ Painel interativo para explorar a aprovação de auditorias (PQC) e o rendimento
     </td>
     <td width="58%" valign="middle">
       <p><strong>Da entrada dos arquivos ao relatório Excel.</strong></p>
-      <p>Validação de CSV/Excel, indicadores de perdas, filtros por linha e histórico de processamentos.</p>
+      <p>Junta as listas de produtos, pedidos e perdas. Depois mostra quantas peças foram perdidas em cada linha e gera um relatório em Excel.</p>
       <p><strong>Python · Flask · SQLite · openpyxl</strong></p>
       <p><a href="https://github.com/alex10presam-lang/scrapflow#readme">Conhecer o projeto ↗</a></p>
       <p><a href="https://github.com/alex10presam-lang/scrapflow#experimente-em-poucos-minutos">Executar a demonstração ↗</a></p>
@@ -107,9 +107,9 @@ Painel interativo para explorar a aprovação de auditorias (PQC) e o rendimento
   </tr>
 </table>
 
-#### IQC Automation · Integração com ERP e Excel
+#### IQC Automation · Conferência de planilhas no recebimento de materiais
 
-O projeto confere se os valores das planilhas atualizadas correspondem às fontes do ERP. Na demonstração, as duas versões têm o mesmo número de linhas, mas a conferência detecta uma quantidade incorreta e identifica a célula `B3`. O exemplo roda em Python com dados fictícios, sem Excel ou acesso ao ERP. [Experimentar IQC Automation](https://github.com/alex10presam-lang/iqc-automation-portfolio#demonstração-em-um-minuto)
+Quando a equipe recebe materiais, os números do Excel precisam bater com os do sistema de gestão. O programa confere uma célula de cada vez e aponta onde revisar. [Veja o que acontece quando falta um registro ou sobra uma linha](https://github.com/alex10presam-lang/iqc-automation-portfolio/blob/main/docs/conferencia.md).
 
 ### Outros projetos · Sistemas de gestão e aplicativos
 
@@ -163,9 +163,8 @@ O projeto confere se os valores das planilhas atualizadas correspondem às fonte
 
 ## Experiência e formação
 
-**Experiência que conecta dados e soluções**
 
-- **Inventus Power · desde agosto de 2026:** tratamento de dados, atualização de bases e indicadores da qualidade e participação em melhorias com planilhas automatizadas e Power BI.
+- **Inventus Power · desde agosto de 2026.** Organizo dados, atualizo os números que a equipe usa para acompanhar a qualidade e ajudo a melhorar planilhas e painéis em Power BI.
 - **Projetos independentes · desde 2023:** desenvolvimento de ferramentas em Python para estoque, vendas e organização de dados de pequenos negócios em Manaus.
 - **Academia STEM (Samsung) · novembro de 2022 a novembro de 2024:** coordenação de uma equipe de **seis pessoas** na entrega de **dois aplicativos**, para navegação fluvial e reciclagem, além de documentação técnica e uso de Scrum e Kanban.
 - Na mesma experiência, integrei uma equipe de **cinco pessoas** em um estudo de desempenho de motor elétrico.
@@ -181,9 +180,6 @@ O projeto confere se os valores das planilhas atualizadas correspondem às fonte
 
 Automatizei uma rotina de planilhas com Python. O tempo de execução passou de aproximadamente **1 hora para 2 minutos**.
 
-| Antes | Com a automação |
-| :---: | :---: |
-| Aproximadamente **60 minutos** | Aproximadamente **2 minutos** |
 
 <sub>Tempos aproximados da rotina citada na minha experiência profissional. Os projetos públicos desta página utilizam dados de demonstração.</sub>
 
@@ -212,7 +208,7 @@ Scrum · Kanban · documentação técnica
 
 No Painel de Indicadores, as consultas Power Query preparam os CSVs e as medidas DAX recalculam a aprovação e o rendimento conforme os filtros. [Ver consultas e medidas](https://github.com/alex10presam-lang/Painel_de_Dados-/blob/main/power-bi/Qualidade.SemanticModel/model.bim)
 
-Uso documentação técnica, Scrum e Kanban para organizar o desenvolvimento e comunicar as entregas.
+Registro as decisões da equipe e uso Scrum e Kanban para organizar tarefas e acompanhar o que já foi entregue.
 
 <a id="contato"></a>
 
