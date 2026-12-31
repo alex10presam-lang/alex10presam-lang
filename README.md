@@ -35,7 +35,8 @@ Projetos públicos selecionados pelo foco em **dados, automação e qualidade**.
 | --- | --- | --- |
 | **[Ordem Cinco](https://github.com/alex10presam-lang/ordem-cinco)** | Previsão de refugo, preparação em SQL e avaliação temporal | [Experimentar a fila de inspeção](https://alex10presam-lang.github.io/ordem-cinco/) |
 | **[Nexo Dados](https://github.com/alex10presam-lang/nexo-dados#readme)** | Preparação de dados, indicadores auditáveis, Python e SQLite | [Caso de qualidade industrial](https://github.com/alex10presam-lang/nexo-dados#caso-de-portfólio--qualidade-industrial) |
-| **[Painel de Dados](https://github.com/alex10presam-lang/Painel_de_Dados-#readme)** | Preparação de CSV/Excel, cálculo de indicadores de qualidade e visualização interativa | [Experimentar o painel](https://github.com/alex10presam-lang/Painel_de_Dados-#experimente-o-painel) |
+| **[Painel de Dados](https://github.com/alex10presam-lang/Painel_de_Dados-#readme)** | Indicadores de qualidade com Power Query e DAX, filtros por linha e mês | [Conferir um recorte em Power BI](https://github.com/alex10presam-lang/Painel_de_Dados-/tree/main/power-bi) |
+| **[Rastro Unidade](https://github.com/alex10presam-lang/rastro-unidade)** | Python e SQL para distinguir releituras de conflitos entre MAC e número de série | [Ver exceções por lote e etapa](https://github.com/alex10presam-lang/rastro-unidade/blob/main/dados/excecoes_exemplo.csv) |
 | **[ScrapFlow](https://github.com/alex10presam-lang/scrapflow#readme)** | Validação de CSV/Excel, cálculo de perdas e automação de relatórios | [Resultado reproduzível](https://github.com/alex10presam-lang/scrapflow#um-resultado-que-você-pode-conferir) |
 | **[IQC Automation](https://github.com/alex10presam-lang/iqc-automation-portfolio#readme)** | Integração com Protheus, automação de Excel e validação por célula | [Demonstração com dados fictícios](https://github.com/alex10presam-lang/iqc-automation-portfolio#demonstração-em-um-minuto) |
 | **[Portal RNC](https://github.com/alex10presam-lang/portal-rnc-demo#readme)** | Fluxos de qualidade, rastreabilidade, regras e indicadores | [Roteiro da demonstração](https://github.com/alex10presam-lang/portal-rnc-demo#um-roteiro-rápido-para-conhecer-o-portal) |
@@ -203,7 +204,7 @@ Scrum · Kanban · documentação técnica
 | Processos e indicadores da qualidade | [Fluxo e decisões técnicas do Portal RNC](https://github.com/alex10presam-lang/portal-rnc-demo#decisões-técnicas-demonstradas) |
 | Documentação e testes | Os READMEs dos projetos incluem instruções de execução, testes e limites conhecidos. |
 
-Power BI, Power Query e DAX fazem parte da experiência e dos estudos descritos acima. Os exemplos públicos desta seleção usam as tecnologias indicadas em cada repositório.
+No Painel de Indicadores, as consultas Power Query preparam os CSVs e as medidas DAX recalculam a aprovação e o rendimento conforme os filtros. [Ver consultas e medidas](https://github.com/alex10presam-lang/Painel_de_Dados-/blob/main/power-bi/Qualidade.SemanticModel/model.bim)
 
 Uso documentação técnica, Scrum e Kanban para organizar o desenvolvimento e comunicar as entregas.
 
